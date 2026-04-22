@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc1",
+    "title": "Introduction to Information Retrieval",
+    "url": "https://example.com/ir-intro",
+    "content": "Information retrieval is the activity of obtaining information resources relevant to an information need from a collection of information resources. Modern systems use indexing, ranking algorithms, and evaluation."
+  },
+  {
+    "id": "doc2",
+    "title": "TF-IDF Explained",
+    "url": "https://example.com/tfidf",
+    "content": "TF-IDF stands for term frequency-inverse document frequency. It is a numerical statistic intended to reflect how important a word is to a document in a collection or corpus."
+  },
+  {
+    "id": "doc3",
+    "title": "Using Web Search APIs",
+    "url": "https://example.com/web-search-apis",
+    "content": "You can query web search services such as the Google Custom Search API or the Bing Search API to collect search results. These APIs return titles, snippets, and target URLs for each result."
+  },
+  {
+    "id": "doc4",
+    "title": "Building a Smart Query Retrieval System",
+    "url": "https://example.com/smart-retrieval",
+    "content": "A smart query retrieval system preprocesses queries, uses document representations like TF-IDF, ranks documents with similarity measures, and displays organized results to users."
+  }
+]
